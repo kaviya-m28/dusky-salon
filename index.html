@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dusky Aesthetic Saloon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<h3>Dusky Aesthetic Salon</h3>
+<nav>
+
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#bridal">Bridal</a>
+<a href="#groom">Groom</a>
+<a href="#about">About Us</a>
+<a href="#booking">Booking</a>
+  
+</nav>
+
+
+
+</header>
+
+<div class="cards">
+
+<div class="card">
+<h4>Hair Cut</h4>
+<p>₹300</p>
+<button onclick="addCustom('Hair Cut',300,this)">Add</button>
+</div>
+
+<div class="card">
+<h4>Facial</h4>
+<p>₹800</p>
+<button onclick="addCustom('Facial',800,this)">Add</button>
+</div>
+
+<div class="card">
+<h4>Hair Spa</h4>
+<p>₹1200</p>
+<button onclick="addCustom('Hair Spa',1200,this)">Add</button>
+</div>
+
+</div>
+
+
+
+
+
+<!-- HOME -->
+
+<section id="home" class="section hero">
+
+<h1>Dusky Aesthetic Saloon</h1>
+<p>Hair • Skin • Bridal • Groom • Spa</p>
+
+<a href="#services">
+<button>Explore Services</button>
+</a>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services" class="section">
+
+<h2 style="text-align:center">Our Services</h2>
+
+</section>
+
+<section class="section" style="background:lightgray">
+
+<h2 style="text-align:center">Saloon Gallery</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/hairst.jfif">
+<p>Hair Styling</p>
+</div>
+
+<div class="card">
+<img src="images/facialt.jfif">
+<p>Facial Treatment</p>
+</div>
+
+<div class="card">
+<img src="images/makeup.jfif">
+<p>Makeup</p>
+</div>
+
+<div class="card">
+<img src="images/sparelax.jfif">
+<p>Spa Relaxation</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- BRIDAL -->
+
+<section id="bridal" class="section" style="background:rgb(247, 183, 193);">
+
+
+<h2 style="text-align:center">Bridal Packages</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/indian.jfif">
+<h4> temple wedding</h4>
+<p>₹15000</p>
+
+<button onclick="addCustom('Temple wedding',15000,this)">Add</button>
+<span class="tick">✔</span>
+
+</div>
+
+<div class="card">
+<img src="images/christ.jfif">
+<h4>Church wedding</h4>
+<p>₹25000</p>
+
+<button onclick="addCustom('Church Wedding',25000,this)">Add</button>
+<span class="tick">✔</span>
+
+</div>
+
+
+<div class="card">
+<img src="images/saree.jfif">
+<h4>Saree Drapping</h4>
+<p>₹1000</p>
+<button onclick="addCustom('Saree drapping',1000,this)">Add</button>
+<span class="tick">✔</span>
+
+</div>
+
+
+<div class="card">
+<img src="images/mehe.jfif">
+<h4>Bridal Mehendi</h4>
+<p>₹4000</p>
+<button onclick="addCustom('Bridal Mehendi',4000,this)">Add</button>
+<span class="tick">✔</span>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GROOM -->
+
+<section id="groom" class="section" style="background:#e6f2ff">
+
+<h2 style="text-align:center">Groom Packages</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/grromch.jfif">
+<h4>Wedding</h4>
+<p>₹1499</p>
+<button onclick="addCustom('Wedding',1499,this)">Add</button>
+<span class="tick">✔</span>
+</div>
+
+<div class="card">
+<img src="images/styling.jfif">
+<h4>Groom Styling</h4>
+<p>₹5000</p>
+<button onclick="addCustom('Groom Styling',5000,this)">Add</button>
+<span class="tick">✔</span>
+</div>
+
+<div  class="card">
+<img src="images/beard.jfif">
+<h4>Beard and Hair</h4>
+<p>₹1500</p>
+<button onclick="addCustom('Beard and Haircut',1500,this)">Add</button>
+<span class="tick">✔</span>
+</div>
+
+
+<div class="card">
+<img src="images/gfac.jfif">
+<h4>Groom Facial</h4>
+<p>₹1200</p>
+<button onclick="addCustom('Groom Facial',1200,this)">Add</button>
+<span class="tick">✔</span>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" style="background:rgba(224, 149, 149, 0.986)">
+
+<h2 style="text-align:center">Special Offers</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/1of.jfif">
+<h4>Bridal Wedding Offer</h4>
+<p>Get 20% Discount on Bridal Packages</p>
+</div>
+
+<div class="card">
+<img src="images/2of.jfif">
+<h4>Hair Spa Offer</h4>
+<p>Hair Spa + Hair Cut Combo ₹1199</p>
+</div>
+
+<div class="card">
+<img src="images/3of.jfif">
+<h4>Facial Combo</h4>
+<p>Facial + Detan Treatment ₹1499</p>
+</div>
+</div>
+</section>
+
+
+
+
+<!-- ABOUT US -->
+<section id="about" class="section about-section">
+  <div class="about-container">
+    
+    <!-- Text / Paragraph -->
+    <div class="about-text">
+      <h2>About Us</h2>
+
+     <p>
+       Welcome to Dusky Aesthetic Saloon is managed by <strong>Kavya</strong> and founded by <strong>Samantha</strong>. 
+        We specialize in hair, skin, bridal, and grooming services. Our team ensures every client feels confident 
+       and radiant on their special day. Our team of professionals is dedicated to making your special day unforgettable, offering personalized care 
+        and attention to every client.
+    </p>
+
+     
+      <p>
+        Our mission is to combine luxury with comfort, providing a premium salon experience that leaves 
+        you feeling confident and radiant. At Dusky Aesthetic Saloon, your beauty is our passion.
+      </p>
+    </div>
+
+    <!-- Image / Founder -->
+    <div class="about-image">
+      <img src="images/sam2.jfif" alt="Founder Kavya Mohanavelu">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BOOKING -->
+
+<section id="booking" class="section">
+
+<h2 style="text-align:center">Book Appointment</h2>
+
+<div id="cartBox">
+
+<ul id="cartList"></ul>
+
+<h3 id="total"></h3>
+
+<input type="text" id="name" placeholder="Your Name">
+<input type="tel" id="phone" placeholder="Phone Number">
+<input type="email" id="email" placeholder="Email">
+<button onclick="finalBooking()">Confirm Booking</button>
+</div>
+</section>
+
+
+<div class="popup" id="successPopup">
+
+<h3>Booking Successful 🎉</h3>
+<p>Your appointment request has been sent.</p>
+
+<button onclick="closePopup()">OK</button>
+
+</div>
+
+<footer>
+  <div class="footer-container">
+
+
+
+<div class="footer-box">
+<h3>Dusky Aesthetic Saloon</h3>
+<p>Your beauty, our priority.</p>
+<p>Professional bridal and grooming services for your special day.</p>
+</div>
+
+<div class="footer-box">
+<h3>Quick Links</h3>
+<p><a href="#home">Home</a></p>
+<p><a href="#services">Services</a></p>
+<p><a href="#bridal">Bridal</a></p>
+<p><a href="#groom">Groom</a></p>
+<p><a href="#booking">Book Appointment</a></p>
+</div>
+
+<div class="footer-box">
+<h3>Contact</h3>
+<p>📍 Chennai, Tamil Nadu</p>
+<p>📞 +91 7358028459</p>
+<p>✉ kaviyamohanavelu18@gmail.com</p>
+<p>🕒 Mon - Sun : 9AM – 8PM</p>
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">© 2026 Dusky Aesthetic Saloon | All Rights Reserved</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+
+<script>
+let cart = [];
+let selectedService = null;
+
+function selectService(serviceName, cardId){
+    selectedService = serviceName;
+
+    // Add to cart if not already
+    if(!cart.includes(serviceName)){
+        cart.push(serviceName);
+
+
+
+    }
+
+    
+    // Show tick on selected card
+    const tick = document.getElementById(`tick-${cardId}`);
+    if(tick) tick.style.display = "inline";
+
+    // Update booking section input
+    const bookingInput = document.getElementById("bookingInput");
+    if(bookingInput) bookingInput.value = selectedService;
+}
+</script>
+
+
+</body>
+</html>
